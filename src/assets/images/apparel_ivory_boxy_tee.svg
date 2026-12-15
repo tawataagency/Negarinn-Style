@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F5F4F2"/>
+  <g filter="url(#shadow)">
+    <!-- Ivory Ecru Oversized Boxy Tee -->
+    <path d="M138 82 C166 100 234 100 262 82 L346 126 L326 196 L280 176 L280 310 C280 318 274 324 266 324 L134 324 C126 324 120 318 120 310 L120 176 L74 196 L54 126 Z" fill="#F2EDE4" stroke="#C8BEB0" stroke-width="3" stroke-linejoin="round"/>
+    <!-- Ribbed Crewneck -->
+    <path d="M138 82 C166 106 234 106 262 82 C244 118 156 118 138 82 Z" fill="#E6DFD3" stroke="#C8BEB0" stroke-width="2.5"/>
+    <!-- Minimalist Geometric Embroidery Motif -->
+    <circle cx="242" cy="164" r="14" fill="#D595AA" opacity="0.85"/>
+    <path d="M234 164 C238 156 246 156 250 164 C246 172 238 172 234 164 Z" fill="#FFFFFF"/>
+    <!-- Shoulder seams -->
+    <path d="M120 176 L112 114" stroke="#D7CFC2" stroke-width="2" stroke-dasharray="4 3"/>
+    <path d="M280 176 L288 114" stroke="#D7CFC2" stroke-width="2" stroke-dasharray="4 3"/>
+  </g>
+  <defs>
+    <filter id="shadow" x="44" y="74" width="312" height="266" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#1E293B" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+</svg>

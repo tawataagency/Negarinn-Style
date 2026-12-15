@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F8F7F4"/>
+  <g filter="url(#shadow)">
+    <!-- Body of Boxy Denim Shomiz -->
+    <path d="M130 92 L162 82 L200 102 L238 82 L270 92 L342 132 L322 198 L280 178 L280 306 C280 314 274 320 266 320 L134 320 C126 320 120 314 120 306 L120 178 L78 198 L58 132 Z" fill="#5D7B9D" stroke="#425C7A" stroke-width="3" stroke-linejoin="round"/>
+    <!-- Left & Right Collar -->
+    <path d="M162 82 L200 102 L182 132 L152 108 Z" fill="#6F8EAF" stroke="#425C7A" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M238 82 L200 102 L218 132 L248 108 Z" fill="#6F8EAF" stroke="#425C7A" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Center Placket -->
+    <rect x="193" y="102" width="14" height="218" fill="#526F90" stroke="#425C7A" stroke-width="2"/>
+    <!-- Pearl Buttons -->
+    <circle cx="200" cy="136" r="4" fill="#F8F5F0" stroke="#425C7A" stroke-width="1.5"/>
+    <circle cx="200" cy="180" r="4" fill="#F8F5F0" stroke="#425C7A" stroke-width="1.5"/>
+    <circle cx="200" cy="224" r="4" fill="#F8F5F0" stroke="#425C7A" stroke-width="1.5"/>
+    <circle cx="200" cy="268" r="4" fill="#F8F5F0" stroke="#425C7A" stroke-width="1.5"/>
+    <!-- Chest Pocket -->
+    <path d="M224 156 H262 V196 L243 206 L224 196 Z" fill="#547192" stroke="#425C7A" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Topstitching -->
+    <path d="M126 296 H274" stroke="#89A6C4" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <path d="M74 186 L92 136" stroke="#89A6C4" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <path d="M326 186 L308 136" stroke="#89A6C4" stroke-width="1.5" stroke-dasharray="4 3"/>
+  </g>
+  <defs>
+    <filter id="shadow" x="45" y="74" width="310" height="262" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#1E293B" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+</svg>

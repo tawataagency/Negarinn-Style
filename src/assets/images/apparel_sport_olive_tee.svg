@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F7F6F3"/>
+  <g filter="url(#shadow)">
+    <!-- Boxy Sport Tee Silhouette -->
+    <path d="M140 84 C166 102 234 102 260 84 L344 128 L322 198 L278 178 L278 308 C278 315 272 320 265 320 L135 320 C128 320 122 315 122 308 L122 178 L78 198 L56 128 Z" fill="#5E6E58" stroke="#3F4B3B" stroke-width="3" stroke-linejoin="round"/>
+    <!-- Ribbed Crew Collar -->
+    <path d="M140 84 C166 106 234 106 260 84 C244 118 156 118 140 84 Z" fill="#4A5745" stroke="#3F4B3B" stroke-width="2.5"/>
+    <!-- Dropped Shoulder & Contrast Sport Stitching -->
+    <path d="M122 178 L112 114" stroke="#C5D0BF" stroke-width="2" stroke-dasharray="5 3"/>
+    <path d="M278 178 L288 114" stroke="#C5D0BF" stroke-width="2" stroke-dasharray="5 3"/>
+    <!-- Subtle Sport Graphic Stripe on Chest -->
+    <rect x="148" y="162" width="104" height="8" rx="4" fill="#EAE6DF"/>
+    <rect x="166" y="178" width="68" height="4" rx="2" fill="#C5D0BF"/>
+    <!-- Hem Stitch -->
+    <path d="M125 304 H275" stroke="#C5D0BF" stroke-width="1.5" stroke-dasharray="4 3"/>
+  </g>
+  <defs>
+    <filter id="shadow" x="45" y="76" width="310" height="260" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#1E293B" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+</svg>
